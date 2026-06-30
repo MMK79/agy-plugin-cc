@@ -1,0 +1,21 @@
+{
+  "name": "agy-plugin-cc",
+  "owner": {
+    "name": "MMK"
+  },
+  "metadata": {
+    "description": "Antigravity (agy) plugin for Claude Code — code reviews and task delegation via the Antigravity CLI.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "agy",
+      "description": "Use the Antigravity CLI (agy) from Claude Code for code reviews and task delegation.",
+      "version": "1.0.0",
+      "author": {
+        "name": "MMK"
+      },
+      "source": "./plugins/agy"
+    }
+  ]
+}
